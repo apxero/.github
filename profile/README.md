@@ -2,7 +2,7 @@
 
 **AI voice agents for Indian businesses.**
 
-Apxero builds, sets up and maintains Apxero Vaani, an AI voice agent that answers inbound business calls and follows up with people who already contacted the business, in Hindi and English. Telugu is in beta, and other Indian languages are available on request after testing with the client's script.
+Apxero builds, sets up and maintains Apxero Vaani, an AI voice agent that answers inbound business calls and follows up with people who already contacted the business, in Hindi and English. 20+ more Indian languages are in beta.
 
 Vaani answers from the business's approved scripts and FAQs, takes messages and callback requests, and hands the call to a person when the caller asks. Call summaries go to the business by email. Calls are recorded only with the caller's consent. Outbound calls are for consented contacts only, such as applicants, enquirers and existing customers.
 
